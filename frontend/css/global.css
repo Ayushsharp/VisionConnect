@@ -1,0 +1,74 @@
+body {
+
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background: #f6f7fb;
+
+}
+
+.layout {
+    display: flex;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+
+    width: 240px;
+    background: white;
+    height: 100vh;
+    padding: 20px;
+    border-right: 1px solid #eee;
+
+}
+
+.brand {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+
+.brand img {
+
+    width: 36px;
+    border-radius: 6px;
+
+}
+
+.sidebar a {
+
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #444;
+    transition: 0.2s;
+
+}
+
+.sidebar a:hover {
+
+    background: #eef2ff;
+    color: #2563eb;
+    transform: translateX(4px);
+
+}
+
+.sidebar a.active {
+
+    background: #2563eb;
+    color: white;
+
+}
+
+/* MAIN */
+
+.main {
+    flex: 1;
+    padding: 35px;   }

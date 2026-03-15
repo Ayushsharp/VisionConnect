@@ -1,0 +1,16 @@
+.dark {
+
+    background: #111827;
+    color: white;
+
+}
+
+.dark .sidebar {
+
+    background: #1f2937;
+
+}
+
+.dark .card {
+
+    background: #1f2937;   }

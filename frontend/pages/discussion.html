@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Discussion Board</title>
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/discussion.css">
+
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+            <h2>VisionConnect</h2>
+
+            <a href="../index.html">Dashboard</a>
+
+            <a href="discussion.html">Discussion</a>
+
+            <a href="notes.html">System Notes</a>
+
+            <a href="whiteboard.html">Whiteboard</a>
+
+            <a href="profile.html">Profile</a>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+
+        <div class="main">
+
+            <h1>Engineering Discussion Board</h1>
+
+            <div class="chat-box" id="messages"></div>
+
+            <div class="chat-input">
+
+                <input id="msgInput" placeholder="Share engineering idea">
+
+                <button onclick="addMsg()" class="primary">
+
+                    Post
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="../js/discussion.js"></script>
+
+</body>
+
+</html>

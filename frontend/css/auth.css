@@ -1,0 +1,70 @@
+body {
+
+    background: #f5f4ef;
+    font-family: Inter, sans-serif;
+
+}
+
+.login-container {
+
+    width: 340px;
+    margin: 120px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+
+}
+
+.login-container h2 {
+
+    margin-bottom: 20px;
+
+}
+
+.login-container input {
+
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+}
+
+.primary {
+
+    width: 100%;
+    margin-top: 15px;
+
+}
+
+.secondary {
+
+    background: #64748b;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    width: 100%;
+    margin-top: 10px;
+
+}
+
+.google {
+
+    background: #db4437;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+    margin-top: 12px;
+    cursor: pointer;
+
+}
+
+.google:hover {
+
+    background: #c1351d;   }

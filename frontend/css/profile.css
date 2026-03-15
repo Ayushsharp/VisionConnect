@@ -1,0 +1,31 @@
+.profile-card {
+
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: auto;
+    text-align: center;
+
+}
+
+.profile-card img {
+
+    width: 90px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+
+}
+
+.skills {
+
+    margin-top: 10px;
+
+}
+
+.skills span {
+
+    background: #e2e8f0;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-right: 6px;   }
